@@ -1,0 +1,17 @@
+{
+  "clases": [
+    "clip_retainer",
+    "grommet",
+    "conector",
+    "terminal",
+    "fusible"
+  ],
+  "img": 224,
+  "coleccion": {
+    "clip_retainer": "Retention and Clips",
+    "grommet": "Grommets and Holes",
+    "conector": "Connectors and Sealing",
+    "terminal": "Splices and Terminals",
+    "fusible": "Fuses and Circuit Protection"
+  }
+}
