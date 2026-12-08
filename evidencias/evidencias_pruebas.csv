@@ -1,0 +1,37 @@
+﻿categoria,prueba,esperado,obtenido,resultado,ms
+Salud,GET /health: servicio y componentes,status ok; texto listo,"ok; {'texto': 'listo', 'vision': 'listo'}",OK,5.7
+Salud,Modelo visual cargado,vision listo,listo,OK,
+Conversaciones,C1: Hola,I1,I1,OK,28.2
+Conversaciones,C2: ¿Qué puedes hacer?,I2,I2,OK,7.3
+Conversaciones,C3: ¿Qué temas puedes consultar?,I3,I3,OK,7.5
+Conversaciones,C4: ¿Qué requerimiento aplica para clips?,I4,I4,OK,8.1
+Conversaciones,C5: ¿Qué regla de diseño afecta un clearance contra un sharp edge?,I5,I5,OK,8.5
+Conversaciones,C6: Dame información de DEMO-RQT-012,I6,I6,OK,6.2
+Conversaciones,C7: Dame información de DEMO-DR-007,I6,I6,OK,6.1
+Conversaciones,C7: ¿Qué otros están relacionados?,I7,I7,OK,6.0
+Conversaciones,C8: ¿Quién es el autor de DEMO-RQT-012?,I11,I11,OK,6.1
+Conversaciones,C9: ¿Cómo pido una desviación para DEMO-RQT-012?,I12,I12,OK,6.1
+Conversaciones,C9: ¿Y quién es el autor?,I11,I11,OK,5.9
+Conversaciones,C10: Is a deviation allowed for DEMO-RQT-039?,I12,I12,OK,5.9
+Conversaciones,C11: What design rules apply to grommets?,I5,I5,OK,6.7
+Conversaciones,C11: thanks,I8,I8,OK,5.5
+Conversaciones,C11: bye,I9,I9,OK,6.1
+Conversaciones,C12: ¿Qué aplica para pintura?,I4,I4,OK,7.7
+Conversaciones,C12: ¿Cuál es el clima hoy?,I10,I10,OK,9.4
+Agente,Decisión ante: Clasifica esta imagen,pedir_imagen,pedir_imagen,OK,3.2
+Agente,Decisión ante: Can you identify this part from a photo?,pedir_imagen,pedir_imagen,OK,3.4
+Agente,Decisión ante: Quiero identificar una pieza,pedir_imagen,pedir_imagen,OK,3.2
+Agente,Decisión ante: ¿Cuál es el clima hoy?,responder_reglas,responder_reglas,OK,5.6
+Agente,Fase tras pedir imagen,esperando_imagen,esperando_imagen,OK,
+Errores,POST /chat sin datos,400 entrada_vacia,400 entrada_vacia,OK,2.8
+Errores,POST /chat con 600 caracteres,400 texto_muy_largo,400 texto_muy_largo,OK,2.8
+Errores,POST /chat con archivo que no es imagen,415 formato_no_valido,415 formato_no_valido,OK,229.7
+Errores,POST /classify_image sin archivo,400 falta_imagen,400 falta_imagen,OK,3.1
+Errores,POST /classify_image con imagen de 6 MB,413,413 solicitud_muy_grande,OK,14.2
+Errores,POST /intent con texto vacío,400 texto_vacio,400 texto_vacio,OK,4.9
+Errores,GET /ruta_inexistente,404 no_encontrado,404 no_encontrado,OK,2.9
+Errores,GET /chat (método incorrecto),405 metodo_no_permitido,405 metodo_no_permitido,OK,2.5
+Imágenes,"Imagen sintética: responde con clase, confianza y nivel",respuesta completa,alta,OK,
+Desempeño,"Latencia /chat (texto), 30 solicitudes",p95 < 1500 ms,media 7 ms; p95 9.0 ms,OK,
+Desempeño,"Latencia /classify_image, 10 solicitudes",p95 < 3000 ms,media 485 ms; p95 517.4 ms,OK,
+Escalabilidad,"Carga ligera: 8 usuarios simultáneos, 40 solicitudes",100 % exitosas,40/40 exitosas; 141.0 solicitudes/s,OK,283.8

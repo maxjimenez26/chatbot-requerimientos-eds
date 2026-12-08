@@ -1,0 +1,106 @@
+{
+  "codigos": {
+    "200": 110,
+    "400": 4,
+    "404": 1,
+    "405": 1,
+    "413": 1,
+    "415": 1
+  },
+  "confianza_media_imagen": 0.997,
+  "intenciones": {
+    "I1": 1,
+    "I10": 2,
+    "I11": 2,
+    "I12": 2,
+    "I13": 4,
+    "I2": 1,
+    "I3": 1,
+    "I4": 32,
+    "I5": 42,
+    "I6": 2,
+    "I7": 1,
+    "I8": 1,
+    "I9": 1
+  },
+  "latencia_ms": {
+    "/chat": {
+      "max": 226.6,
+      "media": 12.2,
+      "n": 96,
+      "p95": 26.9
+    },
+    "/classify_image": {
+      "max": 596.6,
+      "media": 416.7,
+      "n": 13,
+      "p95": 596.6
+    },
+    "/health": {
+      "max": 8386.5,
+      "media": 1198.3,
+      "n": 7,
+      "p95": 8386.5
+    },
+    "/intent": {
+      "max": 0.2,
+      "media": 0.2,
+      "n": 1,
+      "p95": 0.2
+    },
+    "otras": {
+      "max": 0.1,
+      "media": 0.1,
+      "n": 1,
+      "p95": 0.1
+    }
+  },
+  "niveles_imagen": {
+    "alta": 11
+  },
+  "solicitudes": 118,
+  "tasa_error": 0.068,
+  "ultimos_errores": [
+    {
+      "codigo": 400,
+      "endpoint": "/chat",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 400,
+      "endpoint": "/chat",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 415,
+      "endpoint": "/chat",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 400,
+      "endpoint": "/classify_image",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 413,
+      "endpoint": "/classify_image",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 400,
+      "endpoint": "/intent",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 404,
+      "endpoint": "otras",
+      "hora": "22:36:53"
+    },
+    {
+      "codigo": 405,
+      "endpoint": "/chat",
+      "hora": "22:36:53"
+    }
+  ],
+  "uptime_s": 524
+}
