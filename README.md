@@ -18,13 +18,15 @@ Asistente conversacional que combina **texto e imagen** para consultar requerimi
 
 ### Videos de demostración
 
+Grabaciones de pantalla de la aplicación en uso, alojadas en Google Drive (acceso de solo lectura para quien tenga el enlace).
+
 | # | Qué muestra | Enlace |
 | --- | --- | --- |
-| 01 | Conversación y carga de archivos | PENDIENTE |
-| 02 | Reconocimiento de un componente en una foto | PENDIENTE |
-| 03 | Una imagen que no es un componente: el sistema no la reconoce | PENDIENTE |
-| 04 | Prueba de la conversación en inglés | PENDIENTE |
-| 05 | Prueba de conversación en español | PENDIENTE |
+| 01 | Conversación y carga de archivos | [Ver video 01](https://drive.google.com/file/d/1CA9XnDmmahpvTq6kxYCgYiXe4Lr0Dwwe/view?usp=drive_link) |
+| 02 | Reconocimiento de un componente en una foto | [Ver video 02](https://drive.google.com/file/d/1zE5oqtwfMrq9jAqSKaG-QSPulDyVyPji/view?usp=sharing) |
+| 03 | Una imagen que no es un componente: el sistema no la reconoce | [Ver video 03](https://drive.google.com/file/d/1IHW4kA8B_Zuxu9_k8bIxLBWbiCc-0c2c/view?usp=sharing) |
+| 04 | Prueba de la conversación en inglés | [Ver video 04](https://drive.google.com/file/d/1JOXHRFqXNxiDKMteFHvsTTES6ZDppZLB/view?usp=sharing) |
+| 05 | Prueba de conversación en español | [Ver video 05](https://drive.google.com/file/d/1SIJSKQQQczwJUF_ZnjO5_2w9bajMpI56/view?usp=sharing) |
 
 ---
 
